@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "com.application.watch.demo",
+    "restype": "quick_app",
+    "name": "无尽战线",
+    "description": "8 张地图的离线领土策略游戏，一指调兵、攻城略地，含 6 项成就，无内购、无广告、无需联网",
+    "preview": [
+      "media/preview_1_menu.jpg",
+      "media/preview_2_battle.jpg",
+      "media/preview_3_achievement.jpg"
+    ],
+    "icon": "media/icon_512.webp",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "Gaft",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.3.5",
+      "file_name": "downloads/com.application.watch.demo.release.1.3.5.rpk",
+      "versionCode": 9
+    }
+  },
+  "ext": {}
+}
